@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Enzo11/port_scanner/master/assets/hero.svg" width="100%" alt="PORT SCANNER animated banner" />
+
+</div>
+
 # Python Port Scanner
 
 A simple Python port-scanning project.
